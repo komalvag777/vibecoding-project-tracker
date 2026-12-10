@@ -1,7 +1,7 @@
 # Vibecoding Project Tracker — Hackathon Starter
 
 You're forking this  repo as the starting point for the **UXDM Hackathon 2026**. The goal of the hackathon is to ship a Vibecoding Project Tracker in ~3 hours: a Kanban-style tool that tracks your vibecoding tasks and stores the prompts that produced them.
-   
+    
 This starter gives you:      
 
 - A pre-written **PRD** (`PRD.md`) — read it. You don't write the PRD this year; your Milestone 2 is to review it, fill in the TODOs (including your AI teammates), and commit.
